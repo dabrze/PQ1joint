@@ -1,0 +1,133 @@
+{
+  "2.1 Data": {
+    "X-ray": {
+      "entries": 205270,
+      "median resolution": 2.0,
+      "imputed values": {
+        "Clashscore": 388,
+        "Ramachandran outliers [%]": 1438,
+        "Rotamer outliers [%]": 1444,
+        "R free [%]": 5767,
+        "RSRZ outliers [%]": 10450
+      },
+      "entries with imputed values": 14718
+    },
+    "EM": {
+      "entries": 37245,
+      "median resolution": 3.28,
+      "imputed values": {
+        "Clashscore": 353,
+        "Ramachandran outliers [%]": 1099,
+        "Rotamer outliers [%]": 1650,
+        "Q-score": 341
+      },
+      "entries with imputed values": 2207
+    }
+  },
+  "3.1 Geometry": {
+    "PC1 angle, X-ray vs EM [deg]": [
+      3.4690159880143554,
+      2.889852164401159,
+      4.153916620394633
+    ],
+    "PC1 angle, X-ray vs EM, by resolution [deg]": {
+      "< 2 Å": 7.1517853326933105,
+      "2–2.5 Å": 6.126121684091597,
+      "2.5–3 Å": 9.174653941988518,
+      "3–4 Å": 3.9769895436861322,
+      "≥ 4 Å": 4.83558743999417
+    },
+    "Spearman correlation of geometry metrics": {
+      "X-ray": {
+        "Clashscore / Ramachandran outliers [%]": 0.46972339171521105,
+        "Clashscore / Rotamer outliers [%]": 0.5279670897159406,
+        "Ramachandran outliers [%] / Rotamer outliers [%]": 0.4739763460148456
+      },
+      "EM": {
+        "Clashscore / Ramachandran outliers [%]": 0.22522698641875438,
+        "Clashscore / Rotamer outliers [%]": 0.15477420710323317,
+        "Ramachandran outliers [%] / Rotamer outliers [%]": 0.35546667174527485
+      }
+    }
+  },
+  "3.2 Joint ranking": {
+    "PQ1global": {
+      "share of EM models in the lowest 10%": 0.1424352262048597,
+      "share of EM models in the highest 10%": 0.13344073029936904
+    },
+    "PQ1joint": {
+      "share of EM models in the lowest 10%": 0.07703047388911263,
+      "share of EM models in the highest 10%": 0.08473620620217479
+    }
+  },
+  "3.3 Re-refinement": {
+    "PDB-REDO entries requested": 20000,
+    "PDB-REDO entries used": 18114,
+    "CERES entries used": 20652,
+    "share with PDB-REDO clashscore": {
+      "all": 0.2195539361819587,
+      "from 2024": 0.8183683940482298,
+      "before 2024": 0.14735539746365606
+    },
+    "outliers vs Z score (Section S1)": {
+      "Rotamer outliers [%]": {
+        "slope": -0.25569372656983397,
+        "R2": 0.3682446805099432,
+        "rho": -0.5648523725861844
+      },
+      "Ramachandran outliers [%]": {
+        "slope": -0.1259108389084146,
+        "R2": 0.3426310397625688,
+        "rho": -0.4703168590480154
+      }
+    },
+    "Spearman correlation, score vs improvement": {
+      "X-ray: R free": {
+        "PQ1": -0.24018293011324757,
+        "PQ1global": -0.24018293011324757,
+        "PQ1joint": -0.2437573389660371
+      },
+      "X-ray: RSCC": {
+        "PQ1": -0.44254668081899595,
+        "PQ1global": -0.44254668081899595,
+        "PQ1joint": -0.4121153706276399
+      },
+      "EM: CC_mask": {
+        "PQ1": -0.15178783417867234,
+        "PQ1global": -0.15178783417867234,
+        "PQ1joint": -0.16140813696864548
+      }
+    }
+  },
+  "3.4 Matched pairs": {
+    "single-protein entries": {
+      "X-ray": 163050,
+      "EM": 14588
+    },
+    "candidate pairs": 712672,
+    "share of matched pairs with better X-ray resolution": 0.687041564792176,
+    "share of matched pairs with the same preferred member": {
+      "PQ1 / PQ1global": 0.9657701711491442,
+      "PQ1 / PQ1joint": 0.9462102689486552,
+      "PQ1global / PQ1joint": 0.9299103504482478
+    }
+  },
+  "3.4 Representative models": {
+    "proteins": 862,
+    "method changed by PQ1joint": 338,
+    "changed from X-ray to EM": 327,
+    "changed from X-ray to EM: with worse resolution": 327,
+    "changed from X-ray to EM: median resolution loss": 0.7999999999999998,
+    "share with best X-ray and EM within 0.05": 0.12412993039443156,
+    "share of EM among models within 0.5 Å of the best resolution": 0.3561484918793503,
+    "share with the same method as PQ1joint": {
+      "PQ1": 0.9466357308584686,
+      "PQ1global": 0.9211136890951276
+    },
+    "human ferritin heavy chain": {
+      "X-ray": "5jkk",
+      "EM": "6m54",
+      "PQ1joint difference": 0.0010597282642310635
+    }
+  }
+}

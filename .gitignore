@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+
+# written by the score scripts
+results/
+data/*.csv

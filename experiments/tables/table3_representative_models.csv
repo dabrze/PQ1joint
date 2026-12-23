@@ -1,0 +1,6 @@
+﻿Best resolutions,Proteins,Cryo-EM chosen by resolution [%],Cryo-EM chosen by PQ1joint [%]
+Cryo-EM better by more than 0.3 Å,123,100.0,96.7479674796748
+Within 0.3 Å,154,50.0,87.01298701298701
+X-ray better by 0.3-1.0 Å,223,0.0,69.50672645739911
+X-ray better by more than 1.0 Å,362,0.0,29.83425414364641
+All proteins,862,23.201856148491878,59.86078886310905
